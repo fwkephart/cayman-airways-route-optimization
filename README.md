@@ -29,7 +29,7 @@ The results represent one peak-season week. Before putting the recommendation in
 | [Cayman_Airways_Route_Optimization.ipynb](Cayman_Airways_Route_Optimization.ipynb) | Python model, scenario comparisons, and sensitivity analysis |
 | [Cayman_Airways_Data.xlsx](Cayman_Airways_Data.xlsx) | Baseline schedule, model inputs, Excel benchmark, and data definitions |
 | [2025_GCM_data.csv](2025_GCM_data.csv) | BTS flight data used in the notebook |
-| [Cayman_Airways_Project_Report.pdf](Cayman_Airways_Project_Report.pdf) | Written analysis, charts, and recommendation |
+| [Route_Optimization_Written_Report.pdf](Route_Optimization_Written_Report.pdf) | Written analysis, charts, and recommendation |
 
 ## Run the notebook
 
